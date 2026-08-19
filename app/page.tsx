@@ -11,17 +11,17 @@ export const metadata: Metadata = {
 };
 
 export default function Home() {
-  // const res = await fetch("https://jsonplaceholder.typicode.com/users");
-  // const users = await res.json();
+   const res = await fetch("https://jsonplaceholder.typicode.com/users");
+   const users = await res.json();
 
   return (
     <main>
-      {/* <ul>
+      {<ul>
         {users?.map((user: { id: number; name: string}) => (
           <li key={user.id} className={Style.user}>{user.name}</li>
         ))}
         
-      </ul> */}
+      </ul>}
       
     </main>
   );
